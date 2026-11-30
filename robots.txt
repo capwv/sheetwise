@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capwv.github.io/sheetwise/sitemap.xml
