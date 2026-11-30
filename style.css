@@ -80,3 +80,4 @@ figure.gl2 figcaption{font-size:.82rem;color:#94a3b8;padding:8px 6px 0}
 @media (prefers-reduced-motion:reduce){.wafloat{transition:none}}
 
 nav a.lang{border:1px solid var(--gb);color:#f9a8d4;font-weight:700;margin-inline-start:6px}nav a.lang:hover{background:var(--pink);color:#fff}
+@media(max-width:600px){nav a:nth-child(n+2):not(.lang){display:none}nav a{white-space:nowrap}header .wrap{gap:8px}}
