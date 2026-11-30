@@ -1,0 +1,5 @@
+body{direction:ltr}
+ul.ft li:before{right:auto;left:0}
+.pm .num{text-align:left}
+.wafloat{left:auto;right:18px}
+.price small{margin-inline-start:8px}
