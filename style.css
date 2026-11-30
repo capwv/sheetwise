@@ -12,7 +12,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .logo span{font-weight:400;color:var(--mut);font-size:.85rem;direction:ltr}
 nav{display:flex;gap:6px;align-items:center}nav a{padding:4px 14px;border-radius:99px;color:#cbd5e1;font-size:.95rem}nav a:hover{background:var(--glass);color:#fff}
 nav a.on{background:var(--pink);color:#fff}
-@media(max-width:600px){nav a:nth-child(n+3){display:none}.logo span{display:none}}
+@media(max-width:600px){nav a:nth-child(n+3):not(.lang){display:none}.logo span{display:none}}
 .hero{padding:70px 0 90px;position:relative}
 .hero .wrap{display:grid;gap:40px;grid-template-columns:1fr 1.05fr;align-items:center}
 @media(max-width:880px){.hero .wrap{grid-template-columns:1fr}.hero{padding:40px 0 60px}}
@@ -78,3 +78,5 @@ figure.gl2 figcaption{font-size:.82rem;color:#94a3b8;padding:8px 6px 0}
 .wafloat:hover{transform:scale(1.08)}
 .wafloat svg{width:30px;height:30px;fill:#fff}
 @media (prefers-reduced-motion:reduce){.wafloat{transition:none}}
+
+nav a.lang{border:1px solid var(--gb);color:#f9a8d4;font-weight:700;margin-inline-start:6px}nav a.lang:hover{background:var(--pink);color:#fff}
