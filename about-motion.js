@@ -56,13 +56,12 @@
       var jy=(i===0||i===rows)?0:(Math.random()-0.5)*cellH*0.6;
       row.push({x:j*cellW+jx,y:i*cellH+jy});
     }pts.push(row)}
-    var shades=['#161616','#1a1a1a','#1e1c20','#141414','#221d24','#261b22'];
-    var accents=['#4a1d36','#5c2342','#EC4899'];
+    var shades=['#161616','#1a1a1a','#1e1e20','#141414','#1d1d1f','#181818'];
     shards=[];
     function addTri(a,b,c){
       var cx=(a.x+b.x+c.x)/3,cy=(a.y+b.y+c.y)/3;
       if(!solid(cx,cy)) return;
-      var color=Math.random()<0.045?accents[Math.floor(Math.random()*accents.length)]:shades[Math.floor(Math.random()*shades.length)];
+      var color=shades[Math.floor(Math.random()*shades.length)];
       shards.push({
         rx:[a.x-cx,a.y-cy,b.x-cx,b.y-cy,c.x-cx,c.y-cy],
         cx:cx,cy:cy,
