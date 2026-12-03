@@ -73,7 +73,7 @@ figure.gl2 img{width:100%;border-radius:12px;background:#fff;display:block}
 figure.gl2 figcaption{font-size:.82rem;color:#94a3b8;padding:8px 6px 0}
 .note{color:#94a3b8;font-size:.9rem}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-.wafloat{position:fixed;bottom:18px;left:18px;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(37,211,102,.45);z-index:60;transition:transform .2s}
+.wafloat{position:fixed;bottom:18px;left:18px;width:56px;height:56px;border-radius:50%;background:#25D366;display:none;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(37,211,102,.45);z-index:60;transition:transform .2s}
 .wafloat:hover{transform:scale(1.08)}
 .wafloat svg{width:30px;height:30px;fill:#fff}
 @media (prefers-reduced-motion:reduce){.wafloat{transition:none}}
