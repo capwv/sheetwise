@@ -80,3 +80,6 @@ figure.gl2 figcaption{font-size:.82rem;color:#94a3b8;padding:8px 6px 0}
 
 nav a.lang{border:1px solid var(--gb);color:#f9a8d4;font-weight:700;margin-inline-start:6px}nav a.lang:hover{background:var(--pink);color:#fff}
 @media(max-width:700px){header{position:static}header .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:8px;row-gap:6px}nav{width:100%;flex-wrap:wrap;gap:4px 4px}nav a{padding:6px 11px;font-size:.88rem;border:1px solid var(--gb);background:var(--glass)}nav a.lang{margin-inline-start:0}section[id]{scroll-margin-top:16px}}
+
+.smp{font-size:.92rem;margin:0 0 12px;color:#7a7f99}
+.smp a{color:#BE185D;font-weight:600}
