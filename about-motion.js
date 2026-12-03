@@ -4,14 +4,13 @@
   var stage=fig.querySelector('.fig-stage');
   var stack=fig.querySelector('.fig-stack');
   var canvas=fig.querySelector('.fig-shards');
-  var glow=fig.querySelector('.fig-glow');
   var img=fig.querySelector('.fig-img');
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var blocks=[].slice.call(document.querySelectorAll('.about-grid .reveal'));
   blocks.forEach(function(el,i){el.style.transitionDelay=(i*80)+'ms'});
 
-  if(reduce||!stage||!stack||!canvas||!glow||!img) return;
+  if(reduce||!stage||!stack||!canvas||!img) return;
 
   var raf=null, active=false;
   var tX=0,tY=0,sX=0,sY=0;      // pointer tilt targets / smoothed
@@ -134,8 +133,6 @@
     var fx=sX*9, fy=(sP-0.5)*34+idleY+sY*7;
     var fr=sX*0.7+idleR;
     stack.style.transform='translate3d('+fx.toFixed(2)+'px,'+fy.toFixed(2)+'px,0) rotateX('+(-sY*0.9).toFixed(2)+'deg) rotateY('+(sX*0.9).toFixed(2)+'deg) rotate('+fr.toFixed(2)+'deg)';
-    var gx=-sX*15, gy=(sP-0.5)*16+Math.sin(t/1150+1.2)*6-sY*10;
-    glow.style.transform='translate3d('+gx.toFixed(2)+'px,'+gy.toFixed(2)+'px,0)';
     // shard pointer target: real pointer wins; touch devices get a slow idle roam
     if(down||hasPtr){
       // keep last pointer target
